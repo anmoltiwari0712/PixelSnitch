@@ -117,12 +117,6 @@ To prevent API abuse and control AI usage costs:
 - CORS restricted to frontend domain
 - Request body size limits
 
----
-
-PixelSnitch
-├── frontend
-├── backend
-└── README.md
 
 ---
 
