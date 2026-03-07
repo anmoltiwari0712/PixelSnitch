@@ -1,0 +1,67 @@
+.error-popup-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 6, 10, 0.58);
+  z-index: 1200;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.error-popup {
+  width: min(520px, 100%);
+  border-radius: 14px;
+  border: 1px solid #323249;
+  background: linear-gradient(180deg, #191924, #14141d);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.38);
+  padding: 0.95rem 1rem 1rem;
+}
+
+.error-popup-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+
+.error-popup-head h3 {
+  font-size: 1rem;
+  color: #f3f4ff;
+}
+
+.error-popup-body {
+  margin-top: 0.55rem;
+  color: #c2c5db;
+  line-height: 1.5;
+  font-size: 0.92rem;
+}
+
+.error-popup-close {
+  border: none;
+  background: transparent;
+  color: #c4c6db;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.error-validation,
+.error-invalid_url,
+.error-missing_url,
+.error-api,
+.error-unknown {
+  border-color: #4c4c6a;
+}
+
+.error-network,
+.error-timeout {
+  border-color: rgba(245, 158, 11, 0.62);
+}
+
+.error-server,
+.error-auth,
+.error-notfound,
+.error-ratelimit {
+  border-color: rgba(248, 113, 113, 0.62);
+}

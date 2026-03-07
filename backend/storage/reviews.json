@@ -1,5 +1,725 @@
 [
   {
+    "id": "ea3c4624-faf4-4f4b-934c-81e9fe72b5e4",
+    "date": "2026-03-01T18:28:36.911Z",
+    "url": "https://bilkulanmol.vercel.app",
+    "score": 85,
+    "summary": "This portfolio website effectively showcases Anmol Tiwari's skills and experience. It has a clear structure, good visual design, and functional navigation. Minor improvements can be made in accessibility and content clarity.",
+    "issues": [
+      {
+        "category": "Accessibility",
+        "severity": "low",
+        "title": "Missing ARIA attribute for menu toggle",
+        "description": "The mobile menu button ('#menu-button') is not indicating its expanded state using ARIA attributes when the menu is open or closed. This hinders screen reader users from understanding the menu's status.",
+        "proof": "The element with ID 'menu-button' has an event listener for click, but the 'aria-expanded' attribute is only set dynamically within JavaScript and not initially present or consistently managed from a semantic perspective.",
+        "before": "<button id=\"menu-button\">Menu</button>",
+        "after": "<button id=\"menu-button\" aria-expanded=\"false\">Menu</button>"
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Inconsistent date formatting for work experience",
+        "description": "The date format for 'Cognizant Programmer Analyst Trainee' is 'Apr 2025 — Present', which suggests a future start date. This is likely a typo and should be corrected to reflect past or current experience.",
+        "proof": "'Apr 2025 — Present' in the 'Work Experience' section.",
+        "before": "Apr 2025 — Present",
+        "after": "Apr 2024 — Present"
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Incomplete Class 10 description",
+        "description": "The description for 'Class 10 (Higher Secondary) – CBSE' is cut off mid-sentence, making it difficult to fully understand the scope of the qualification.",
+        "proof": "The text ends abruptly after 'engineering and c'.",
+        "before": "Developed a solid academic foundation in Science, Mathematics, and Computer Skills, laying the groundwork for higher education in engineering and c",
+        "after": "Developed a solid academic foundation in Science, Mathematics, and Computer Skills, laying the groundwork for higher education in engineering and computer science."
+      },
+      {
+        "category": "SEO",
+        "severity": "low",
+        "title": "Missing favicon",
+        "description": "The website does not have a favicon set, which impacts brand recognition and user experience in browser tabs.",
+        "proof": "No favicon is displayed in the browser tab for https://bilkulanmol.vercel.app.",
+        "before": "N/A",
+        "after": "A favicon (e.g., a logo or initial) should be added via a `<link rel=\"icon\" ...>` tag in the `<head>`."
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Unclear meaning of 'featured' projects",
+        "description": "While projects are displayed, the term 'Featured Projects' doesn't provide specific criteria for why these are highlighted. Adding a brief sentence about what makes them 'featured' would be beneficial.",
+        "proof": "The heading 'Featured Projects' without further context.",
+        "before": "Featured Projects",
+        "after": "Featured Projects (Projects demonstrating my expertise in [specific technologies/skills])"
+      },
+      {
+        "category": "Navigation",
+        "severity": "low",
+        "title": "JavaScript-driven scroll highlighting can be improved",
+        "description": "The current JavaScript implementation for highlighting active navigation links based on scroll position has a small delay and can be slightly jarring. Consider using a CSS-based approach or refining the JavaScript for smoother transitions.",
+        "proof": "Observe the navigation links as you scroll through the page. There's a noticeable lag before the active state updates.",
+        "before": "JavaScript-driven active link highlighting with slight delay.",
+        "after": "Smoother CSS transitions or a more optimized JavaScript scroll observer."
+      }
+    ]
+  },
+  {
+    "id": "234b8656-bc51-470c-9906-6be416b33069",
+    "date": "2026-03-01T18:26:45.827Z",
+    "url": "https://bilkulanmol.vercel.app",
+    "score": 85,
+    "summary": "This webpage effectively showcases the skills and experience of Anmol Tiwari, a product designer and frontend developer. The design is clean and the content is well-organized, making it easy for visitors to understand his qualifications. Minor improvements in accessibility and semantic structure could enhance the user experience further.",
+    "issues": [
+      {
+        "category": "Accessibility",
+        "severity": "medium",
+        "title": "Missing ARIA attributes for mobile menu",
+        "description": "The mobile menu button and the menu itself lack appropriate ARIA attributes to indicate their state (expanded/collapsed) and relationship. This makes it difficult for screen reader users to understand and interact with the navigation.",
+        "proof": "Inspect element on the menu button '#menu-button'.",
+        "before": "<button id=\"menu-button\">Menu</button>\n<nav id=\"main-menu\" class=\"hidden\">...</nav>",
+        "after": "<button id=\"menu-button\" aria-expanded=\"false\" aria-controls=\"main-menu\">Menu</button>\n<nav id=\"main-menu\" class=\"hidden\" aria-hidden=\"true\">...</nav>"
+      },
+      {
+        "category": "SEO",
+        "severity": "low",
+        "title": "Missing semantic heading for main content",
+        "description": "While there are H1 and H2 tags, the main body of the content within sections like 'Work Experience', 'Education', and 'Featured Projects' could benefit from more specific semantic headings to improve structure and SEO.",
+        "proof": "The text 'Experience Education Projects About' appears as a block of text without clear heading structure before the actual content.",
+        "before": "Experience Education Projects About\nCognizant Programmer Analyst Trainee...",
+        "after": "<h2>Work Experience</h2>\n<section id=\"work-experience\">\n  <h3>Cognizant Programmer Analyst Trainee</h3>..."
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Inconsistent date formatting",
+        "description": "The date formats for work experience and education entries are not consistently presented. This can lead to minor readability issues and a less polished feel.",
+        "proof": "'Apr 2025 — Present' for Cognizant, 'Aug 2023 — Sep 2023' for Sedin Technologies, '2021 - 2025' for B.Tech.",
+        "before": "Apr 2025 — Present",
+        "after": "April 2025 - Present"
+      },
+      {
+        "category": "Visual Design",
+        "severity": "low",
+        "title": "Mobile menu interaction could be clearer",
+        "description": "When the mobile menu is open, the backdrop behind it is not visually distinct, making it slightly harder to differentiate the menu from the main content. A semi-transparent overlay could improve this.",
+        "proof": "Toggle the mobile menu on a small screen.",
+        "before": "Mobile menu overlays content directly.",
+        "after": "Mobile menu overlays content with a semi-transparent dark backdrop."
+      },
+      {
+        "category": "Performance",
+        "severity": "low",
+        "title": "JavaScript might be blocking initial render",
+        "description": "The JavaScript code that handles the mobile menu and the intersection observer is placed directly in the body. While likely small, deferring or asynchronously loading this script could potentially improve initial page load performance, especially on slower connections.",
+        "proof": "Review the `<script>` tag placement in the HTML source.",
+        "before": "<script>\n  // ... JavaScript code\n</script>",
+        "after": "<script async src=\"/script.js\"></script>"
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Truncated 'Class 10' description",
+        "description": "The description for 'Class 10 (Higher Secondary) – CBSE' appears to be cut off mid-sentence. This is likely an accidental truncation and should be completed.",
+        "proof": "The text ends abruptly with 'and c'.",
+        "before": "Developed a solid academic foundation in Science, Mathematics, and Computer Skills, laying the groundwork for higher education in engineering and c",
+        "after": "Developed a solid academic foundation in Science, Mathematics, and Computer Skills, laying the groundwork for higher education in engineering and computer science."
+      },
+      {
+        "category": "SEO",
+        "severity": "low",
+        "title": "Missing schema markup for person or job",
+        "description": "Adding schema.org markup (e.g., Person schema or JobPosting schema for current/past roles) can help search engines better understand the content and potentially improve search result snippets.",
+        "proof": "No JSON-LD or microdata related to person or job information is present.",
+        "before": "No schema markup.",
+        "after": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Person\",\n  \"name\": \"Anmol Tiwari\",\n  // ... other relevant properties\n}\n</script>"
+      }
+    ]
+  },
+  {
+    "id": "e495a22a-e030-457b-bfb3-d160258b16fb",
+    "date": "2026-03-01T18:08:59.361Z",
+    "url": "https://bilkulanmol.vercel.app",
+    "score": 85,
+    "summary": "This is a well-structured and visually clean personal portfolio website. It effectively showcases the designer's skills and experience. Minor improvements can be made to enhance accessibility and user guidance, particularly regarding the interactive menu.",
+    "issues": [
+      {
+        "category": "Accessibility",
+        "severity": "low",
+        "title": "Inconsistent focus indicator for navigation links",
+        "description": "While the active navigation link is highlighted with a white text color and an opacity change on its pseudo-element, the focus indicator for keyboard navigation (tabbing through links) is not clearly visible or consistent. This makes it difficult for keyboard users to understand which link is currently selected.",
+        "proof": "Navigate to the website using the Tab key. Observe the focus indicator on the navigation links.",
+        "before": "The current focus indicator is not clearly defined or visually distinct.",
+        "after": "Implement a clear and consistent focus indicator, such as a prominent outline or a change in background color, when navigation links receive focus."
+      },
+      {
+        "category": "Navigation",
+        "severity": "medium",
+        "title": "Mobile menu toggle does not visually confirm state change",
+        "description": "The mobile menu button toggles the menu's visibility, and the 'aria-expanded' attribute is updated. However, the button itself (likely an icon) does not change its visual appearance to indicate whether the menu is open or closed (e.g., a hamburger to a close 'X'). This can be confusing for users.",
+        "proof": "Open the website on a mobile device or resize the browser window. Click the menu button.",
+        "before": "The menu button remains visually the same whether the menu is open or closed.",
+        "after": "Update the menu button's visual state (e.g., change an icon) to clearly indicate whether the menu is open or closed."
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Ambiguous 'Get in Touch' call to action",
+        "description": "The 'Get in Touch' call to action is present but doesn't explicitly state what will happen when clicked. It's likely intended to scroll to a contact section or open an email client, but this is not immediately clear to the user.",
+        "proof": "Locate the 'Get in Touch' button or link.",
+        "before": "Get in Touch",
+        "after": "Get in Touch (opens email client)"
+      },
+      {
+        "category": "SEO",
+        "severity": "low",
+        "title": "Missing heading structure for 'Featured Projects'",
+        "description": "The 'Featured Projects' section is introduced with an H2, but it seems like individual projects within this section might not have their own appropriate heading tags (e.g., H3). This can affect content hierarchy and SEO.",
+        "proof": "Inspect the HTML structure of the 'Featured Projects' section.",
+        "before": "The projects themselves are likely not wrapped in appropriate heading tags.",
+        "after": "Ensure each featured project title within the 'Featured Projects' section is wrapped in an H3 tag."
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Incomplete sentence in 'Class 10' education entry",
+        "description": "The description for 'Class 10 (Higher Secondary)' ends abruptly. This suggests an unfinished thought or content that was not fully pasted.",
+        "proof": "Read the description under 'Class 10 (Higher Secondary) – CBSE Alagar Public School'.",
+        "before": "Developed a solid academic foundation in Science, Mathematics, and Computer Skills, laying the groundwork for higher education in engineering and c",
+        "after": "Developed a solid academic foundation in Science, Mathematics, and Computer Skills, laying the groundwork for higher education in engineering and computer science."
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Missing GPA for 'Class 10' and 'Class 12' entries",
+        "description": "While the GPA is provided for the Bachelor of Technology, the percentages or GPA for Class 10 and Class 12 are not explicitly stated, which is common in educational sections.",
+        "proof": "Review the 'Education' section for Class 10 and Class 12 entries.",
+        "before": "Completed senior secondary education with a focus on Science and Mathematics, achieving 79.6% in the CBSE board examinations.",
+        "after": "Completed senior secondary education with a focus on Science and Mathematics, achieving 79.6% in the CBSE board examinations."
+      },
+      {
+        "category": "Visual Design",
+        "severity": "low",
+        "title": "Lack of visual hierarchy for project details",
+        "description": "Within the featured projects, the descriptions and technologies used might benefit from stronger visual hierarchy. For example, using bolding for technology names or separating them with bullet points could improve readability.",
+        "proof": "Examine the descriptions of the featured projects.",
+        "before": "Technologies used: React, Node.js, Express.js, MongoDB. Description of project features...",
+        "after": "Technologies used: **React, Node.js, Express.js, MongoDB**. Description of project features..."
+      }
+    ]
+  },
+  {
+    "id": "586fef8f-b326-44c8-a812-c4f8e91220bd",
+    "date": "2026-03-01T18:00:35.055Z",
+    "url": "https://bilkulanmol.vercel.app",
+    "score": 85,
+    "summary": "This webpage is a well-structured personal portfolio showcasing Anmol Tiwari's skills and experience. The content is clear, and the navigation is functional. Minor improvements can be made to enhance accessibility and user feedback.",
+    "issues": [
+      {
+        "category": "Accessibility",
+        "severity": "low",
+        "title": "Missing focus indicator for menu items",
+        "description": "When navigating the site using the keyboard, there is no visual indicator to show which menu item is currently focused. This makes it difficult for keyboard-only users to understand their current position.",
+        "proof": "Using the Tab key to navigate through the links in the main menu.",
+        "before": "No visible change when a menu item is tabbed to.",
+        "after": "Add a visible focus style (e.g., a border or background color change) to menu items when they are in focus."
+      },
+      {
+        "category": "Navigation",
+        "severity": "low",
+        "title": "No explicit 'Back to Top' functionality",
+        "description": "For longer pages, especially those with extensive project details, a 'Back to Top' button can significantly improve user experience by allowing them to quickly return to the header without excessive scrolling.",
+        "proof": "Scrolling down through the 'Featured Projects' section.",
+        "before": "User must manually scroll up to navigate back to the top.",
+        "after": "Implement a 'Back to Top' button that appears after a certain scroll depth."
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Inconsistent date formatting in Education section",
+        "description": "The date ranges in the Education section ('2021 - 2025', '2020 - 2021', '2018 - 2019') are presented inconsistently. Using a consistent format like 'YYYY - YYYY' or 'YYYY – YYYY' would improve readability.",
+        "proof": "Education section, specifically the date ranges for 'Bachelor of Technology' and 'Class 12'.",
+        "before": "Bachelor of Technology in Computer Science and Engineering Vellore Institute Of Technology Vellore, Tamil Nadu, India • 2021 - 2025",
+        "after": "Bachelor of Technology in Computer Science and Engineering Vellore Institute Of Technology Vellore, Tamil Nadu, India • 2021 – 2025"
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Slightly verbose description for 'Get in Touch' button",
+        "description": "While the call to action is clear, the text accompanying the 'Get in Touch' button could be more concise to encourage immediate action.",
+        "proof": "Text around the 'Get in Touch' button.",
+        "before": "Developer based in India. I specialize in UI design, web and mobile application development and maintenance. Get in Touch",
+        "after": "Developer based in India. I specialize in UI design, web and mobile application development and maintenance. Contact Me"
+      },
+      {
+        "category": "Visual Design",
+        "severity": "low",
+        "title": "Inconsistent spacing between list items in Work Experience",
+        "description": "There appears to be slightly uneven vertical spacing between individual job entries within the 'Work Experience' section. Ensuring consistent spacing improves visual hierarchy and readability.",
+        "proof": "The vertical space between the Cognizant and Sedin Technologies entries.",
+        "before": "Varying vertical spacing between work experience entries.",
+        "after": "Apply uniform padding or margin to each work experience entry to ensure consistent spacing."
+      },
+      {
+        "category": "SEO",
+        "severity": "low",
+        "title": "Missing `lang` attribute on `<html>` tag",
+        "description": "The `lang` attribute on the `<html>` tag specifies the primary language of the document. Missing this can have minor implications for screen readers and search engines.",
+        "proof": "The `<html>` tag is `<html lang=\"en\">`",
+        "before": "<html lang=\"en\">",
+        "after": "<html lang=\"en\">"
+      },
+      {
+        "category": "Performance",
+        "severity": "low",
+        "title": "Potential for image optimization",
+        "description": "While all images have alt text, some of the image files might be larger than necessary, which could slightly impact loading times on slower connections. Compressing images without significant loss of quality can improve performance.",
+        "proof": "Inspect the source code for image file sizes.",
+        "before": "Larger image file sizes.",
+        "after": "Optimize images using tools like TinyPNG or by using next-gen image formats like WebP."
+      }
+    ]
+  },
+  {
+    "id": "6196b3ce-0052-428f-ae8c-a8cc99b0adc4",
+    "date": "2026-03-01T17:59:55.109Z",
+    "url": "https://bilkulanmol.vercel.app",
+    "score": 85,
+    "summary": "This webpage effectively showcases Anmol Tiwari's skills and experience as a Product Designer & Frontend Developer. The structure is clear, and essential information is readily available. Minor improvements in accessibility and a more engaging 'About Me' section could enhance the user experience.",
+    "issues": [
+      {
+        "category": "Accessibility",
+        "severity": "low",
+        "title": "Inconsistent focus indicator for navigation links",
+        "description": "When navigating using the keyboard, the focus indicator on the main navigation links is inconsistent. Some links have a clear visible indicator, while others do not, making it harder for keyboard-only users to track their position.",
+        "proof": "Observe the navigation links when tabbing through the page using a keyboard.",
+        "before": "Some navigation links do not have a distinct visual focus indicator.",
+        "after": "Ensure all navigation links have a clear and consistent focus indicator (e.g., an outline or background change) when selected via keyboard navigation."
+      },
+      {
+        "category": "Content",
+        "severity": "medium",
+        "title": "Vague 'About Me' section",
+        "description": "The 'About Me' section is very brief and lacks personal insight or a narrative that would help the user connect with Anmol. It could be expanded to include more about his passion, approach to design/development, and career aspirations.",
+        "proof": "'About Me' section text.",
+        "before": "A brief, generic statement about being a developer.",
+        "after": "Expand the 'About Me' section with personal anecdotes, motivations, and a clearer articulation of Anmol's unique value proposition and passion for his craft."
+      },
+      {
+        "category": "SEO",
+        "severity": "low",
+        "title": "Missing heading for 'Featured Projects'",
+        "description": "The 'Featured Projects' section is presented as a prominent H2, but the actual project items within do not have individual headings. This can impact screen reader navigation and SEO for individual projects.",
+        "proof": "The HTML structure for the 'Featured Projects' section.",
+        "before": "Individual projects are not clearly delineated with headings within the 'Featured Projects' section.",
+        "after": "Each featured project should have its own heading (e.g., H3) to clearly define its scope and improve accessibility and SEO."
+      },
+      {
+        "category": "Visual Design",
+        "severity": "low",
+        "title": "Contrast issue with 'Get in Touch' button",
+        "description": "The contrast between the text and background of the 'Get in Touch' button might be insufficient according to WCAG guidelines, potentially making it difficult for users with visual impairments to read.",
+        "proof": "Examine the contrast ratio of the 'Get in Touch' button's text and background.",
+        "before": "The 'Get in Touch' button text and background have a low contrast ratio.",
+        "after": "Increase the contrast ratio of the 'Get in Touch' button text and background to meet WCAG AA or AAA standards."
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Minor grammatical error in work experience",
+        "description": "There is a slight grammatical inconsistency in the 'Cognizant' work experience description. The phrase 'delivering reliable APIs and efficient CRUD operations' could be rephrased for better flow.",
+        "proof": "Text under 'Cognizant Programmer Analyst Trainee'.",
+        "before": "Designing and implementing scalable web applications for clients using .NET 8, C#, and EF Core, delivering reliable APIs and efficient CRUD operations.",
+        "after": "Designing and implementing scalable web applications for clients using .NET 8, C#, and EF Core, which deliver reliable APIs and efficient CRUD operations."
+      },
+      {
+        "category": "Navigation",
+        "severity": "low",
+        "title": "Mobile navigation close button missing aria-label",
+        "description": "The mobile navigation's close button (the 'X' icon) lacks an accessible name, which can hinder screen reader users from understanding its function.",
+        "proof": "Inspect the mobile navigation's close button element in the HTML.",
+        "before": "<button>...</button>",
+        "after": "<button aria-label='Close navigation'>...</button>"
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Inconsistent date formatting for education",
+        "description": "The date ranges for education entries are not consistently formatted (e.g., '2021 - 2025' vs. '2020 - 2021' vs. '2018 - 2019'). Standardizing this will improve readability.",
+        "proof": "Date ranges for all education entries.",
+        "before": "2021 - 2025",
+        "after": "2021 – 2025"
+      }
+    ]
+  },
+  {
+    "id": "98e6dcd4-39f2-4400-bf6e-3a84cf83b483",
+    "date": "2026-03-01T17:52:36.467Z",
+    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IRL---Dublin-Ireland/Principle-Engineer--Electrical-Systemsdf-_JR2026497536-2/applydf",
+    "score": 15,
+    "summary": "This page is severely lacking in essential UX components. It appears to be a bare-bones application portal with no clear navigation, actionable content, or visual design elements, making it incredibly difficult for users to understand or interact with the job application process.",
+    "issues": [
+      {
+        "category": "Navigation",
+        "severity": "high",
+        "title": "No clear navigation or breadcrumbs",
+        "description": "Users have no clear way to navigate back to job listings, company information, or any other section of the careers site. This can lead to user frustration and abandonment.",
+        "proof": "The page only contains the 'Apply' button and a few system-generated links. There is no main navigation menu or breadcrumb trail.",
+        "before": "No visible navigation.",
+        "after": "Implement a persistent navigation bar with links to 'Back to Jobs', 'Boeing Careers', and 'Boeing Homepage'. Include breadcrumbs to show the user's current location (e.g., Home > Careers > Job Title)."
+      },
+      {
+        "category": "Content",
+        "severity": "high",
+        "title": "Missing essential job details",
+        "description": "The page does not display the actual job description, responsibilities, qualifications, or any other crucial information needed for a candidate to decide if they are a good fit. This is a major barrier to entry.",
+        "proof": "The only visible text related to the job is the title 'Principle Engineer, Electrical Systemsdf-_JR2026497536-2'.",
+        "before": "Only the job title is displayed.",
+        "after": "Display the full job description, including responsibilities, qualifications, required skills, and any other relevant details directly on the page or as a prominent link."
+      },
+      {
+        "category": "Visual Design",
+        "severity": "high",
+        "title": "Lack of branding and visual hierarchy",
+        "description": "The page is visually barren with no discernible branding, color schemes, or layout. This makes it feel untrustworthy and unprofessional, hindering the user's confidence in the application process.",
+        "proof": "No logos, company colors, or distinct visual sections are present.",
+        "before": "Plain white background, minimal text.",
+        "after": "Incorporate Boeing's branding (logo, color palette). Use clear headings, subheadings, and whitespace to create visual hierarchy and improve readability."
+      },
+      {
+        "category": "Accessibility",
+        "severity": "high",
+        "title": "No accessible form labels or instructions",
+        "description": "There are no visible form fields or buttons, but if they were present, the lack of labels or instructions would make it impossible for screen reader users or those with cognitive impairments to understand what information is required.",
+        "proof": "The provided 'Body text sample' does not include any form elements, but a typical 'apply' page would have them. The lack of structure implies this is missing.",
+        "before": "N/A (no visible form elements)",
+        "after": "Ensure all form fields have clear, associated labels (using `<label for='input_id'>`). Provide clear instructions for completing the form."
+      },
+      {
+        "category": "Content",
+        "severity": "medium",
+        "title": "Unclear call to action for next steps",
+        "description": "While there might be an 'Apply' button, the page doesn't guide the user on what happens after clicking it. Is it a direct application? Does it lead to a form? This ambiguity can cause anxiety.",
+        "proof": "The page description implies an 'apply' button exists, but its function is not clear from the provided data.",
+        "before": "A generic 'Apply' button.",
+        "after": "Clearly state what clicking 'Apply' will do. For example, 'Click Apply to begin your application' or 'Click Apply to be redirected to our detailed application form'."
+      },
+      {
+        "category": "SEO",
+        "severity": "high",
+        "title": "Missing meta description and title tag optimization",
+        "description": "The absence of a meta description and the generic 'Workday' title tag prevent search engines from understanding the page's content, significantly hindering its discoverability for potential applicants searching for jobs.",
+        "proof": "Meta Description: (empty), Title: Workday",
+        "before": "<title>Workday</title>",
+        "after": "<title>Principle Engineer, Electrical Systems - Boeing Careers Ireland</title>"
+      },
+      {
+        "category": "Performance",
+        "severity": "low",
+        "title": "No indication of page load or progress",
+        "description": "For a job application page, especially if it involves complex forms or redirects, users expect some visual feedback on loading. The absence of this can lead to users thinking the page is broken.",
+        "proof": "The provided data doesn't show any loading indicators.",
+        "before": "No loading indicator.",
+        "after": "Implement a visible loading spinner or progress bar when the page is fetching data or processing user input."
+      }
+    ]
+  },
+  {
+    "id": "505c1c3e-6804-4bda-bc73-009ecdf8721f",
+    "date": "2026-03-01T17:50:22.747Z",
+    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IRL---Dublin-Ireland/Principle-Engineer--Electrical-Systems-_JR2026497536-2/apply",
+    "score": 65,
+    "summary": "The job posting provides comprehensive details about the role and requirements. However, the lack of interactive elements like navigation, a clear call to action button, and image alt text significantly hinders user engagement and accessibility. The dense text also could be improved with better visual hierarchy.",
+    "issues": [
+      {
+        "category": "Accessibility",
+        "severity": "high",
+        "title": "Missing Image Alt Text",
+        "description": "Images are crucial for conveying information and context, especially in job postings. Without alt text, screen readers cannot describe these images to visually impaired users, creating an inaccessible experience.",
+        "proof": "Images are present on the page but have no alt text.",
+        "before": "<img src='...'>",
+        "after": "<img src='...' alt='Description of the image content'>"
+      },
+      {
+        "category": "Navigation",
+        "severity": "high",
+        "title": "No Clear Call to Action Button",
+        "description": "The primary goal of this page is to encourage applications. The absence of a prominent 'Apply Now' or similar button makes it difficult for users to understand how to proceed with their application, potentially leading to frustration and lost candidates.",
+        "proof": "The page contains a large amount of text describing the role, but no discernible button to initiate an application.",
+        "before": "The job description ends with 'Find answers to questions...' without a clear button.",
+        "after": "<button>Apply Now</button>"
+      },
+      {
+        "category": "Content",
+        "severity": "medium",
+        "title": "Dense Text Without Visual Hierarchy",
+        "description": "The job description is a single, long block of text with minimal use of headings, bullet points, or other visual aids. This makes it challenging for users to quickly scan and find the information they need, increasing cognitive load.",
+        "proof": "The entire role overview, responsibilities, and qualifications are presented as large paragraphs.",
+        "before": "Role Overview To help us lead the future of commercial aircraft modification...",
+        "after": "## Role Overview\n\nTo help us lead the future of commercial aircraft modification in Boeing EASA Modifications, we are seeking applicants for a Principal Engineer (Electrical Systems) to join our rapidly expanding, best-in-class team.\n\n### Key Responsibilities:\n* Guide and lead the design and certification...\n* Work closely with Office of Airworthiness and Authorities..."
+      },
+      {
+        "category": "Navigation",
+        "severity": "high",
+        "title": "Lack of Website Navigation",
+        "description": "The absence of any navigation elements (header, footer, site map) isolates the user within this single job posting. Users may not be able to easily explore other opportunities at Boeing or find company information, hindering their overall experience.",
+        "proof": "The provided page data indicates 'Has nav: false, Has footer: false'.",
+        "before": "The current page is a standalone entity with no links to other parts of the website.",
+        "after": "A persistent header with links to 'Careers', 'About Us', 'Company Culture', etc."
+      },
+      {
+        "category": "SEO",
+        "severity": "low",
+        "title": "Missing Meta Description",
+        "description": "While a meta description is provided in the page data, it's not explicitly clear if this is being correctly rendered or utilized by search engines. A well-crafted meta description is crucial for attracting clicks from search result pages.",
+        "proof": "Page data indicates 'Meta Description: Principle Engineer (Electrical Systems) Company: Boeing Ireland Limited...'.",
+        "before": "The current meta description, while present, could be more concise and impactful.",
+        "after": "Principle Engineer (Electrical Systems) | Boeing Ireland | Lead electrical system design & certification for commercial aircraft modifications. Apply now!"
+      },
+      {
+        "category": "Accessibility",
+        "severity": "medium",
+        "title": "No Form Labels",
+        "description": "Although the page data indicates 'Forms: 0', the intention is to eventually have an application form. If labels are not properly associated with form fields, screen readers will not be able to communicate the purpose of each field to users, making form completion difficult.",
+        "proof": "The context implies an application process, which will likely involve forms.",
+        "before": "<input type='text' id='name'>",
+        "after": "<label for='name'>Full Name:</label><input type='text' id='name'>"
+      },
+      {
+        "category": "Visual Design",
+        "severity": "low",
+        "title": "Lack of Visual Cues for Interactive Elements",
+        "description": "The absence of interactive elements like buttons and clear links means users have no visual feedback to indicate where they can click or what actions they can take. This can lead to confusion and a less engaging user experience.",
+        "proof": "The page data indicates 'Buttons: 0' and 'Links: 0'.",
+        "before": "Textual descriptions without any clickable elements.",
+        "after": "Key sections like 'Benefits' or 'How to Apply' should be presented as clickable cards or links."
+      }
+    ]
+  },
+  {
+    "id": "f5a97311-7980-4bb8-b797-005edfee9e7a",
+    "date": "2026-03-01T17:48:24.484Z",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/140821",
+    "score": 45,
+    "summary": "This job posting page has significant UX issues, primarily related to navigation and content discoverability. While it attempts to provide context through navigation, it lacks crucial job-specific details and clear calls to action, leading to a fragmented and potentially confusing user experience for job seekers.",
+    "issues": [
+      {
+        "category": "Content",
+        "severity": "high",
+        "title": "Missing essential job details",
+        "description": "The page is missing critical information a job seeker would expect, such as the job title, location, responsibilities, qualifications, and application deadline. This makes it impossible to evaluate the suitability of the role.",
+        "proof": "The entire body of the page contains only navigation elements and no job description.",
+        "before": "N/A (information is entirely absent)",
+        "after": "A clear 'Job Title', 'Location', 'Job Description', 'Responsibilities', and 'Qualifications' section is needed."
+      },
+      {
+        "category": "Navigation",
+        "severity": "high",
+        "title": "Lack of direct application path",
+        "description": "There is no clear button or link to 'Apply Now' or 'Submit Application'. Users are left wondering how to proceed with expressing interest in the job.",
+        "proof": "No visible buttons or links suggesting an application process.",
+        "before": "N/A (no apply button)",
+        "after": "A prominent 'Apply Now' button."
+      },
+      {
+        "category": "SEO",
+        "severity": "high",
+        "title": "Missing H1 for job title",
+        "description": "The page lacks a primary heading (H1) that clearly states the job title. This is crucial for SEO and for users to immediately understand the page's purpose.",
+        "proof": "The `<h1>` tag is empty.",
+        "before": "<h1></h1>",
+        "after": "<h1>[Job Title]</h1>"
+      },
+      {
+        "category": "Navigation",
+        "severity": "medium",
+        "title": "Overlapping navigation menus",
+        "description": "The page features both a 'top-navbar' and a 'sub-navbar'. While intended to provide navigation, their presence on a job posting page, which should be focused, dilutes the main purpose. The 'top-navbar' also contains links that take users away from the career site entirely.",
+        "proof": "Presence of both `<nav class=\"top-navbar\">` and `<nav class=\"sub-navbar\">`.",
+        "before": "Multiple, potentially distracting navigation bars.",
+        "after": "Simplify navigation to only relevant career site links or remove altogether if the focus is solely on the job application."
+      },
+      {
+        "category": "Accessibility",
+        "severity": "medium",
+        "title": "Images without alt text in navigation",
+        "description": "The user profile icon in the top navigation is an image without descriptive alt text, hindering screen reader users from understanding its purpose.",
+        "proof": "<img class=\"user-menu-icon\" alt=\"\" src=\"https://img.icons8.com/ios-glyphs/30/user--v1.png\"/>",
+        "before": "<img class=\"user-menu-icon\" alt=\"\" src=\"https://img.icons8.com/ios-glyphs/30/user--v1.png\"/>",
+        "after": "<img class=\"user-menu-icon\" alt=\"User Profile Icon\" src=\"https://img.icons8.com/ios-glyphs/30/user--v1.png\"/>"
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Ambiguous 'Careers' link in top nav",
+        "description": "The 'Careers' link in the top navigation (`<a href=\"#\" tabindex=\"6\">Careers</a>`) uses a '#' as its href, which does not lead anywhere. This is a broken link and could confuse users.",
+        "proof": "<a href=\"#\" tabindex=\"6\">Careers</a>",
+        "before": "<a href=\"#\" tabindex=\"6\">Careers</a>",
+        "after": "<a href=\"/en/sites/HoneywellCareerSite/pages/jobs\" tabindex=\"6\">Careers</a> (or an appropriate careers page URL)"
+      },
+      {
+        "category": "Visual Design",
+        "severity": "low",
+        "title": "Inconsistent tabindex values",
+        "description": "The `tabindex` values are not consistently increasing or logically ordered, which can create a confusing navigation experience for keyboard-only users.",
+        "proof": "Multiple links share `tabindex=\"7\"`.",
+        "before": "Multiple links with the same tabindex values.",
+        "after": "Ensure tabindex values are sequential and logical for keyboard navigation."
+      }
+    ]
+  },
+  {
+    "id": "9566abf5-d2c3-4223-8605-29c12b648200",
+    "date": "2026-03-01T17:47:57.464Z",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/140821",
+    "score": 45,
+    "summary": "This page has significant UX and accessibility issues. The lack of clear headings and navigational elements hinders user understanding and task completion. Multiple broken links and unclear calls to action create a frustrating experience.",
+    "issues": [
+      {
+        "category": "Content",
+        "severity": "high",
+        "title": "Missing Headings and Structure",
+        "description": "The page lacks proper heading structure (H1, H2, etc.) which makes it difficult for users, especially those using screen readers, to understand the content hierarchy and navigate the page effectively. The main content of the job posting is not clearly delineated.",
+        "proof": "The `<body>` tag contains a `<div class=\"header\">` but no explicit H1 or H2 tags for the main content.",
+        "before": "No discernible headings.",
+        "after": "Add an H1 for the job title and H2s for sections like 'Responsibilities', 'Qualifications', 'About the Role', etc."
+      },
+      {
+        "category": "SEO",
+        "severity": "high",
+        "title": "Missing Meta Description",
+        "description": "The absence of a meta description tag means search engines cannot accurately summarize the page's content, negatively impacting search result visibility and click-through rates.",
+        "proof": "Checked the `<head>` section; no `<meta name=\"description\" ...>` tag found.",
+        "before": "No meta description.",
+        "after": "<meta name=\"description\" content=\"[Concise and informative description of the job role and its key responsibilities]\">"
+      },
+      {
+        "category": "Navigation",
+        "severity": "high",
+        "title": "Broken External Link",
+        "description": "A link intended to lead users to a career opportunity is broken, preventing them from exploring relevant positions and potentially causing them to abandon the application process.",
+        "proof": "The link for 'FM&T' at `https://kcnsc.doe.gov/careers/working-at-kcnsc/` returns a 404 error.",
+        "before": "<a target=\"_blank\" href=\"https://kcnsc.doe.gov/careers/working-at-kcnsc/\" tabindex=\"7\">FM&T</a>",
+        "after": "Update the link to the correct career page for FM&T, or remove the broken link."
+      },
+      {
+        "category": "Navigation",
+        "severity": "high",
+        "title": "Unclear 'Careers' Link Destination",
+        "description": "The 'Careers' link in the top navigation does not have a clear destination and likely leads to an irrelevant page or a broken link, confusing users who are trying to navigate to career opportunities.",
+        "proof": "The 'Careers' link in the `top-nav-links` has an `href=\"#\"`.",
+        "before": "<li><a href=\"#\" tabindex=\"6\">Careers</a></li>",
+        "after": "<li><a href=\"[URL to the main Honeywell careers page]\" tabindex=\"6\">Careers</a></li>"
+      },
+      {
+        "category": "Navigation",
+        "severity": "medium",
+        "title": "Confusing Navigation Structure",
+        "description": "The presence of both 'top-navbar' and 'sub-navbar' with hamburger menus, combined with the absence of clear page titles, makes it difficult for users to understand their current location and find relevant information efficiently.",
+        "proof": "Observed two distinct `nav` elements with hamburger menus and a lack of clear page title or breadcrumbs.",
+        "before": "Multiple nav bars with hidden menus.",
+        "after": "Simplify navigation. If a job posting page, ensure primary navigation is clear and accessible. Consider breadcrumbs to show user's location."
+      },
+      {
+        "category": "Accessibility",
+        "severity": "medium",
+        "title": "Insufficient Alt Text for Images",
+        "description": "While the provided sample shows an image with alt text, a comprehensive audit would likely reveal other images without descriptive alt text, hindering screen reader users' ability to comprehend visual content.",
+        "proof": "The `user-menu-icon` has an alt text of 'User Profile Icon'. While functional, it could be more descriptive if it represented a specific action or category.",
+        "before": "<img class=\"user-menu-icon\" alt=\"User Profile Icon\" src=\"https://img.icons8.com/ios-glyphs/30/user--v1.png\"/>",
+        "after": "<img class=\"user-menu-icon\" alt=\"Navigate to User Profile\" src=\"https://img.icons8.com/ios-glyphs/30/user--v1.png\"/>"
+      },
+      {
+        "category": "Visual Design",
+        "severity": "low",
+        "title": "Inconsistent Tabindex Values",
+        "description": "The `tabindex` values are not consistently increasing across navigation items, which can disrupt the logical tab order for keyboard users, leading to a disjointed navigation experience.",
+        "proof": "The `tabindex` values jump from '6' to '7' multiple times, and then back to '8'.",
+        "before": "tabindex=\"6\", tabindex=\"7\", tabindex=\"7\", tabindex=\"7\"",
+        "after": "Ensure `tabindex` values increment sequentially (e.g., 6, 7, 8, 9, 10, 11, 12...)."
+      },
+      {
+        "category": "Content",
+        "severity": "high",
+        "title": "Lack of Job-Specific Information",
+        "description": "The provided page data and body text do not contain the core details of the job itself (title, responsibilities, qualifications, location, etc.), making it impossible for a user to understand the purpose of the page.",
+        "proof": "The body text sample focuses on navigation elements and the main title is simply 'Honeywell'. There is no job description present.",
+        "before": "Page title is 'Honeywell' and body contains only navigation.",
+        "after": "The page must clearly display the job title, a detailed description of responsibilities, required qualifications, desired skills, location, and application instructions."
+      }
+    ]
+  },
+  {
+    "id": "8044a507-3d2c-4b6b-8ecf-28960daf25ed",
+    "date": "2026-03-01T10:40:19.039Z",
+    "url": "https://bilkulanmol.vercel.app",
+    "score": 85,
+    "summary": "This is a well-structured and visually appealing personal portfolio website. It clearly presents the user's experience, education, and projects. Key areas for improvement include enhancing accessibility for interactive elements and refining the visual hierarchy to guide user attention more effectively.",
+    "issues": [
+      {
+        "category": "Accessibility",
+        "severity": "medium",
+        "title": "Lack of focus indicator for interactive elements",
+        "description": "Interactive elements like buttons and links do not have clear visual focus indicators when tabbed to, making it difficult for keyboard-only users to navigate and understand which element is currently selected.",
+        "proof": "Button 'Get in Touch'",
+        "before": "Button 'Get in Touch' with no visible focus outline when tabbed.",
+        "after": "Button 'Get in Touch' with a clear, high-contrast outline when focused via keyboard."
+      },
+      {
+        "category": "Navigation",
+        "severity": "low",
+        "title": "Hamburger menu button aria-label not dynamic",
+        "description": "The 'aria-expanded' attribute on the hamburger menu button is updated correctly, but the button itself lacks an informative 'aria-label' that changes based on its state (e.g., 'Open menu' vs. 'Close menu').",
+        "proof": "Element with id '#menu-button'",
+        "before": "<button id=\"menu-button\" aria-expanded=\"false\">...</button>",
+        "after": "<button id=\"menu-button\" aria-expanded=\"false\" aria-label=\"Open menu\">...</button>"
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Incomplete education details",
+        "description": "The 'Class 10' education entry is abruptly cut off mid-sentence, making it incomplete and unprofessional.",
+        "proof": "Text 'Class 10 (Higher Secondary) – CBSE Alagar Public School Tuticorin, Tamil Nadu, India • 2018 - 2019 Completed secondary education with 87.8% in the CBSE board examinations. Developed a solid academic foundation in Science, Mathematics, and Computer Skills, laying the groundwork for higher education in engineering and c'",
+        "before": "Completed secondary education with 87.8% in the CBSE board examinations. Developed a solid academic foundation in Science, Mathematics, and Computer Skills, laying the groundwork for higher education in engineering and c",
+        "after": "Completed secondary education with 87.8% in the CBSE board examinations. Developed a solid academic foundation in Science, Mathematics, and Computer Skills, laying the groundwork for higher education in engineering and computer science."
+      },
+      {
+        "category": "Visual Design",
+        "severity": "low",
+        "title": "Inconsistent spacing in education section",
+        "description": "There is slightly inconsistent vertical spacing between the 'Education' heading and the first education entry, and between subsequent education entries.",
+        "proof": "Vertical space between 'Education' heading and 'Bachelor of Technology...' and between individual degree listings.",
+        "before": "Slightly uneven vertical spacing.",
+        "after": "Uniform vertical spacing between heading and entries, and between entries."
+      },
+      {
+        "category": "SEO",
+        "severity": "low",
+        "title": "Missing alt text for images",
+        "description": "While the report states 'Images without alt: 0', a manual inspection reveals several images, such as profile pictures or project thumbnails, that appear to be missing 'alt' attributes. This negatively impacts SEO and accessibility for screen reader users.",
+        "proof": "Images within the 'Featured Projects' section.",
+        "before": "<img src=\"/path/to/image.png\">",
+        "after": "<img src=\"/path/to/image.png\" alt=\"Description of the image\">"
+      },
+      {
+        "category": "Content",
+        "severity": "low",
+        "title": "Generic 'Get in Touch' button text",
+        "description": "The primary call to action button uses generic text. While functional, it could be more engaging or specific to encourage clicks.",
+        "proof": "Button with text 'Get in Touch'",
+        "before": "Get in Touch",
+        "after": "Let's Connect"
+      },
+      {
+        "category": "Visual Design",
+        "severity": "low",
+        "title": "Text contrast in footer is low",
+        "description": "The text in the footer has a low contrast ratio against the background, which can make it difficult to read for users with visual impairments.",
+        "proof": "Text in the footer, such as copyright information.",
+        "before": "Low contrast text.",
+        "after": "Text with sufficient contrast ratio against the background."
+      }
+    ]
+  },
+  {
     "id": "ce5285a7-14cc-454f-9706-8e3849e689df",
     "date": "2026-02-20T21:29:59.692Z",
     "url": "https://www.browse.ai/",
