@@ -119,30 +119,9 @@ To prevent API abuse and control AI usage costs:
 
 ---
 
-# 📂 Project Structure
-
 PixelSnitch
-│
 ├── frontend
-│   ├── src
-│   │   ├── pages
-│   │   ├── components
-│   │   ├── styles
-│   │   └── utils
-│   │
-│   └── vite.config.js
-│
 ├── backend
-│   ├── routes
-│   │   ├── analyze.js
-│   │   ├── history.js
-│   │   └── status.js
-│   │
-│   ├── services
-│   │   └── gemini.js
-│   │
-│   └── index.js
-│
 └── README.md
 
 ---
@@ -151,7 +130,7 @@ PixelSnitch
 
 ## 1️⃣ Clone the repository
 
-git clone https://github.com/anmoltiwari0712/PixelSnitch.git
+git clone https://github.com/anmoltiwari0712/PixelSnitch.git  <br>
 cd PixelSnitch
 
 ---
