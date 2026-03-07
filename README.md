@@ -201,30 +201,6 @@ Environment variables configured via Vercel dashboard.
 
 ---
 
-# 📸 Screenshots
-
-### Homepage
-(Add screenshot here)
-
-### UX Analysis Report
-(Add screenshot here)
-
-### System Status Dashboard
-(Add screenshot here)
-
----
-
-# 📈 Future Improvements
-
-- UX scoring system
-- Screenshot evidence for issues
-- Website comparison mode
-- Export report as PDF
-- User authentication
-- Team collaboration
-
----
-
 # 👨‍💻 Author
 
 **Anmol Tiwari**
